@@ -48,3 +48,10 @@ model/notebooks/charts/
 # Environment variable files (API keys, etc.)
 .env
 .env.local
+
+# API pycache
+api/__pycache__/
+
+# Pytest and ruff caches
+.pytest_cache/
+.ruff_cache/
